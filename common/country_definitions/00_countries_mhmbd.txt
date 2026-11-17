@@ -145,7 +145,7 @@ HNN = {
 SGP = {
 	color = { 255 102 156 }
 	
-	country_type = recognized
+	country_type = colonial
 	
 	tier = city_state
 	
