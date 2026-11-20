@@ -15,7 +15,7 @@
         building_coal_mine = 84
         building_iron_mine = 96
         building_lead_mine = 81
-        building_copper_mine = 6
+        building_copper_mine = 12
         building_gold_mine = 2
         building_logging_camp = 27
         building_hardwood_logging = 6

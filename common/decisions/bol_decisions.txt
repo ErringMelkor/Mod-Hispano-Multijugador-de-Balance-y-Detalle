@@ -1,11 +1,10 @@
 ﻿aceptar_nativos_decision = {
 	is_shown = {
 		OR = {
-			country_has_primary_culture = cu:south_andean
-			country_has_primary_culture = cu:north_andean
-		}
-		NOT = {
-			country_has_primary_culture = cu:aimara
+			c:BOL ?= this
+			c:PEU ?= this
+			was_formed_from = BOL
+			was_formed_from = PEU
 		}
 	}
 

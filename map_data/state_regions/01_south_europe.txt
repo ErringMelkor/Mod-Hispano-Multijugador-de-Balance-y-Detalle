@@ -602,7 +602,7 @@ STATE_LOWER_ANDALUSIA = {
     capped_resources = {
         building_iron_mine = 30
         building_sulfur_mine = 60
-        building_copper_mine = 6
+        building_copper_mine = 9
         building_logging_camp = 4
         building_fishing_wharf = 9
     }
@@ -944,7 +944,7 @@ STATE_NORTHERN_THRACE = {
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_tobacco_plantation" "building_vineyard" }
     capped_resources = {
         building_iron_mine = 35
-        building_copper_mine = 4
+        building_copper_mine = 6
         building_logging_camp = 17
         building_hardwood_logging = 1
         building_fishing_wharf = 6
@@ -967,7 +967,7 @@ STATE_BULGARIA = {
     arable_land = 38
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_vineyard" }
     capped_resources = {
-        building_copper_mine = 4
+        building_copper_mine = 6
         building_logging_camp = 14
         building_fishing_wharf = 2
     }
