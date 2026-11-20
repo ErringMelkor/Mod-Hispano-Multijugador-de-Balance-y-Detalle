@@ -1336,7 +1336,7 @@ STATE_CHELYABINSK = {
     capped_resources = {
         building_iron_mine = 95
         building_coal_mine = 25
-        building_copper_mine = 6
+        building_copper_mine = 9
         building_logging_camp = 16
         building_gold_mine = 3
     }

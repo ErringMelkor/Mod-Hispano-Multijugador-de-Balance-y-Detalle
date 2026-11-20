@@ -14,7 +14,7 @@
         building_coal_mine = 84
         building_iron_mine = 68
         building_lead_mine = 31
-        building_copper_mine = 7
+        building_copper_mine = 9
         building_logging_camp = 7
         building_whaling_station = 4
         building_fishing_wharf = 8
@@ -77,7 +77,7 @@ STATE_TASMANIA = {
     capped_resources = {
         building_iron_mine = 35
         building_lead_mine = 15
-        building_copper_mine = 4
+        building_copper_mine = 6
         building_logging_camp = 24
         building_hardwood_logging = 4
         building_whaling_station = 2
