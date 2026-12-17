@@ -1,0 +1,60 @@
+﻿l_english:
+
+#mexico y sudamerica no tienen en ingles algunos
+
+#incluye lo siguiente: estados y rasgos estatales
+
+#australia
+ state_trait_tiranny_of_distance: "The Tiranny of Distance"
+ state_trait_savage_river: "Savage River"
+
+#china
+ state_trait_jingdezhen_lead_deposits: "Jingdezhen Lead Deposits"
+ state_trait_daye_iron_mine: "Daye Iron Deposits"
+ state_trait_Khingan_Mountains: "Khingan Mountains
+ state_trait_tian_shan_mountain: "Tian Shan Mountain"
+ state_trait_tian_shan_foothills: "Tian Shan Foothills"
+ state_trait_Bohai_Sea: "Bohai Sea" 
+
+#ethiopia
+ state_trait_ethiopian_highlands: "Ethiopian Highlands"
+
+#italy
+ state_trait_lake_fucine: "Lake Fucine"
+ state_trait_fucine_basin: "Fucine Basin"
+ state_trait_golfo_di_napoli: "Gulf of Naples"
+ state_trait_golfo_di_cagliari: "Gulf of Cagliari"
+ state_trait_golfo_di_genoa: "Gulf of Genoa"
+ state_trait_golfo_di_tarento: "Gulf of Tarento"
+ state_trait_laguna_veneta: "Laguna Veneta"
+
+#mexico
+ state_trait_sierra_madre_watershed: "Sierra Madre Watershed"
+ state_trait_sierra_madre: "Sierra Madre"
+
+#ottomans
+ state_trait_bosphorus_strait: "Bosphorus Strait"
+ state_trait_cedar_woods: "Lebanon Cedar"
+ state_trait_malatya_iron_deposits: "Malatya Iron Deposits" 
+
+#russia
+ state_trait_pinsk_marshlands: "Pinsk Marshlands"
+ state_trait_cold_water_ports: "Cold Water Ports"
+
+#southamerica
+ ##brasil
+ state_trait_rio_de_janeiro_harbor: "Puerto de Río de Janeiro"
+ ##uruguay
+ state_trait_bay_of_candelaria: "Bahía de la Candelaria"
+ ##venezuela
+ state_trait_gulf_of_paria: "Golfo de Paria"
+
+#spain
+ state_trait_cuenca_guadalquivir: "Guadalquivir Basin"
+ state_trait_bahia_de_cadiz: "Cadiz Bay"
+ state_trait_iberian_pyrite_belt: "Iberian Pyrite Belt"
+ state_trait_ebro_river: "Ebro River"
+ state_trait_rias_gallegas: "Galician Estuaries"
+ state_trait_cochinilla_canaria: "Cochinilla Canaria"
+ state_trait_meseta_iberica: "Iberian Plateau"
+

@@ -1,0 +1,72 @@
+﻿l_english:
+
+#mexico no lo tiene todo en ingles
+
+#incluye lo siguiente: ideologias, leyes, personajes y modificadores del pais
+
+#argentina
+ ig_trait_promesa_de_tierras: "Promise of Land"
+ ig_trait_promesa_de_tierras_desc: "By fomenting immigration we can extract the endless wealth of the soil."
+ 
+#china
+ ideology_fiscal_conservative: "Fiscal conservatism"
+ ideology_fiscal_conservative_desc: "Economical theory under which the peasantry is the fiscal heart of the state."
+ ideology_manchu_supremacy: "Manchu Supremacism"
+ ideology_manchu_supremacy_desc: "This group believes manchu noblemen should lead the military forces of the country."
+ 
+ ig_trait_neoconfucian_retreat: "Neoconfucian Retreat"
+ ig_trait_neoconfucian_retreat_desc: "We do not retreat—we preserve. In times of chaos, it is our duty to guard the moral foundations of society. Let others chase novelty; we shall uphold order, virtue, and the wisdom of the ancients."
+ ig_trait_manchu_quarreling: "Manchu Quarreling"
+ ig_trait_manchu_quarreling_desc: "We are heirs to centuries of imperial service, yet now our unity falters. As Manchu and Han scholars dispute doctrine and precedent, the bureaucracy splinters—draining the authority once drawn from order and consensus."
+ ig_trait_lack_of_leadership: "Lack of Leadership"
+ ig_trait_lack_of_leadership_desc: "We march with courage, but without direction. Incompetent command drains our strength, wastes our supplies, and shatters morale. Until true leadership rises, every campaign risks collapse from within."
+ ig_trait_stunted_innovation: "Stunted Innovation"
+ ig_trait_stunted_innovation_desc: "Without vision or confidence, enterprise withers. As the engines of progress slow, capital flees risk, and invention yields to hesitation."
+ ig_trait_fierce_quotaism: "Fierce Quotaism"
+ ig_trait_fierce_quotaism_desc: "We uphold the sanctity of tradition and order. When merit is cast aside for quotas, the pillars of wisdom crack. Let the halls of learning remember: respect must be earned, not redistributed."
+ ig_trait_autonomous_breakdown: "Autonomous Breakdown"
+ ig_trait_autonomous_breakdown_desc: "We formed the backbone of local administration and commercial order. But with our coordination frayed, inefficiencies multiply—credit tightens, records lapse, and the state apparatus begins to stall at its lowest levels."
+ ig_trait_turban_rebellion: "Turban Rebellion" 
+ ig_trait_turban_rebellion_desc: "We are the sons and daughters of the soil, long ignored and now enraged. Our hands sow the land, yet our voices go unheard. If our toil is forgotten, then let our rebellion be remembered."
+ 
+ NHA: "Jin Dinasty"
+ NHA_ADJ: "Jin"
+ SON: "Song Dinasty"
+ SON_ADJ: "Song"
+ 
+ law_eight_banner_army: "Eight Banner Army"
+ law_eight_banner_army_desc: "The Eight Banners were administrative/military divisions under the Qing dynasty into which all Manchu households were placed."
+
+#great britain
+ ideology_british_hegemony: "British Hegemony"
+
+#india
+ ideology_indian_princes_2: "New Indian Princes"
+ ideology_british_entrepeneurs_2: "New British Entrepeneurs"
+
+#mexico
+ ig_trait_aguila_del_norte: "Eagle of the North"
+ ig_trait_aguila_del_norte_desc: "As the Colossus of the South does, we must be like an eagle, and trample and devour the snakes that surround us."
+ ig_trait_pies_descalzos: "Pies Descalzos"
+ ig_trait_pies_descalzos_desc: "Aunque no tengamos nada, el pueblo mexicano siempre se alzará para defender su justa patria."
+
+ Agustin_Jeronimo: "Agustín Jerónimo"
+
+#ottomans
+ otomanosphere: "Otomanosphere"
+
+#usa
+ ig_trait_filibustery: "Filibustery"
+ ig_trait_filibustery_desc: "By Delaying, Denying and Defending we can functionally impede any reform."
+ ig_trait_king_cotton: "King Cotton"
+ ig_trait_king_cotton_desc: "He who rules the cotton rules the world."
+
+ ideology_republican_reactionary: "Republican Reactionary"
+ ideology_republican_reactionary_desc: "This group believes in a republican system while having xenophobic beliefs"
+ ideology_republican_paternalistic_usa: "American Elitist"
+ ideology_laissez_faire_usa: "American Laissez Faire"
+ ideology_laissez_faire_usa_desc: "This group believes in free flow of labor, but not of trade."
+ ideology_plutocratic_usa: "American Plutocratic"
+ ideology_plutocratic_usa_desc: "This group believes in a societal system where the rich have the upper hand."
+
+ law_usa_consumption: "Excises Act"

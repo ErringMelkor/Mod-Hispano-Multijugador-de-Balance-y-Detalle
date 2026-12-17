@@ -1,0 +1,51 @@
+﻿l_english:
+
+#incluye lo siguiente:  edificios, monumentos y metodos de produccion
+
+#building
+ ac_power: "Alternating Current"
+ ac_power_desc: "Electrical current in which the magnitude and direction varies ciclically."
+ 
+#production methods
+ pm_ac_current_disabled: "Direct Current Only"
+ pm_ac_current: "Alternating Current"
+ pm_cannery_fruit: "Canned Fruit"
+ pm_electrical_workshops: "Electrical Workshops"
+ pm_electrical_workshops_principio_industria: "Efficient Electrical Workshops"
+ pm_dye_production_principio_industria: "Efficient Synthetic Dye"
+ pm_apple_orchards_principio_agricultura: "Extensive Apple Orchards"
+ pm_sugar_beets_principio_agricultura: "Sugar Beets"
+ pm_citrus_orchards_principio_agricultura: "Extensive Citrus Orchards"
+ pm_fig_orchards_building_rice_farm_principio_agricultura: "Extensive Fig Orchards"
+ pm_fig_orchards_principio_agricultura: "Extensive Fig Orchards"
+ pm_sheep_farms_principio_agricultura: "Extensive Sheep Farms"
+ pm_intensive_grazing_ranch_principio_agricultura: "Efficient Intensive Grazing Ranch"
+ pm_poultry_farms_principio_agricultura: "Poultry Farms"
+ pm_intensive_poultry_farms_principio_agricultura: "Intensive Poultry Farms"
+ pm_dynamite_resource_extraction_principle_coal: "Efficient Dynamite Extraction"
+ pm_dynamite_resource_extraction_principle_iron: "Efficient Dynamite Extraction"
+ pm_dynamite_resource_extraction_principle_lead: "Efficient Dynamite Extraction"
+ pm_dynamite_resource_extraction_principle_sulfur: "Efficient Dynamite Extraction"
+ pm_dynamite_resource_extraction_principle_gold: "Efficient Dynamite Extraction"
+ pm_no_efficient_bureaucracy_principle: "No Bureaucratic Principle"
+ pm_efficient_bureaucracy_principle: "Efficient Bureaucracy"
+ pm_charcoal: "Charcoal Production"
+ pm_synthetic_rubber_production_principio_mod: "Efficient Synthetic Rubber"
+ pm_synthetic_oil_production_principio_mod: "Efficient Synthetic Oil"
+ pm_company_regional_headquarter_privately_owned: "Privately Owned Regional Headquarters"
+ pm_company_regional_headquarter_privately_owned_aristocrats: "Privately Owned Aristocratic Regional Headquarters"
+ pm_company_regional_headquarter_privately_owned_shopkeepers: "Privately Owned Shopkeeper Regional Headquarters"
+ pm_company_regional_headquarter_privately_owned_academics: "Privately Owned Academic Regional Headquarters"
+ pm_company_regional_headquarter_privately_owned_bureaucrats: "Privately Owned Bureaucratic Regional Headquarters"
+ pm_company_regional_headquarter_principle_divine_economics_2: "Divine Economics Regional Headquarters"
+ pm_company_regional_headquarter_principle_divine_economics_2_aristocrats: "Divine Economics Aristocratic Regional Headquarters"
+ pm_company_regional_headquarter_principle_divine_economics_2_shopkeepers: "Divine Economics Shopkeeper Regional Headquarters"
+ pm_company_regional_headquarter_principle_divine_economics_2_academics: "Divine Economics Academic Regional Headquarters"
+ pm_company_regional_headquarter_principle_divine_economics_2_bureaucrats: "Divine Economics Bureaucratic Regional Headquarters"
+ pm_company_regional_headquarter_government_run: "Government Run Regional Headquarters"
+ pm_company_regional_headquarter_worker_cooperative: "Worker Cooperative Regional Headquarters"
+
+#production methods groups
+ pmg_alternate_building_power_plant: "Current"
+ pmg_efficient_bureaucracy_principle: "Efficient Bureaucracy Principle"
+ pmg_ownership_building_company_regional_headquarter: "Building Company Regional Headquarters"
