@@ -1,0 +1,22 @@
+﻿l_english:
+
+#incluye lo siguiente: modificadores
+
+ unit_combat_unit_type_trench_infantry_defense_add: "Trench Infantry Defense"
+ unit_combat_unit_type_trench_infantry_defense_add_desc: "Flat Modifier to Unit Defense"
+ 
+ modifier_csa_hiring_bonus: "CSA Hidden Bonus"
+ csa_static_modifier: "Confederate War Fervor"
+ integration_efforts: "Integration Efforts"
+ slavery_de_facto: "De Facto Slavery"
+
+ mex_explosion_demografica: "Destino Manifiesto Mexicano"
+
+ rejected_opium_wars: "Rejected Opium Wars"
+ irish_oppression: "Irish Oppression"
+ irish_oppression_lessened: "Irish Oppression Lessened"
+
+ sca_explosion_demografica: "Demographic Boom of Scandinavia"
+
+ unt_explosion_demografica: "Dutch Demographic Boom"
+ 

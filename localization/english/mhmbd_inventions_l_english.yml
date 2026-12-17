@@ -1,0 +1,33 @@
+﻿l_english:
+
+#incluye lo siguiente: tecnologias y sus descripciones
+
+#inventions
+ needle_gun: "Needle Gun"
+ dynamic_field_fortifications: "Dynamic Field Fortifications"
+ combined_arms_tactics: "Combined Arms Tactics"
+ revolver: "Revolver"
+ modern_uniform: "Modern Uniforms"
+ steel_frame_armor: "Steel Frame Armor"
+ battlefield_rotation: "Battlefield Rotation"
+ explosive_shells: "Explosive Shells"
+ rotating_turrets: "Rotating Turrets"
+ siege_artillery: "Siege Artillery"
+ spearhead_tactics: "Spearhead Tactics"
+ hand_grenades: "Hand Grenades"
+
+ malaria_prevention: "Antibiotics"
+
+#invention descriptions
+ needle_gun_desc: "A breech-loading rifle that uses a long, needle-like firing pin to ignite a paper cartridge. It offers a higher rate of fire and improved accuracy compared to traditional muzzle-loading rifles."
+ dynamic_field_fortifications_desc: "Field fortifications that can be quickly constructed and adapted to changing battlefield conditions, providing enhanced protection for troops."
+ combined_arms_tactics_desc: "An approach to warfare that integrates different branches of the military, such as infantry, cavalry, and artillery, to achieve greater effectiveness on the battlefield."
+ revolver_desc: "A type of handgun with a revolving cylinder that holds multiple rounds, allowing for faster firing and reloading compared to single-shot pistols."
+ modern_uniform_desc: "Modern uniforms provide better protection and comfort for soldiers in the field."
+ steel_frame_armor_desc: "Ships constructed with steel frames offer greater durability and resistance to damage compared to traditional wooden ships."
+ battlefield_rotation_desc: "Rotating troops on the battlefield to ensure that fresh units are always engaged in combat, reducing fatigue and maintaining combat effectiveness."
+ explosive_shells_desc: "Naval artillery shells filled with explosive material, designed to detonate upon impact or at a predetermined distance, causing significant damage to enemy ships and fortifications."
+ rotating_turrets_desc: "Vessels equipped with rotating gun turrets, allowing for greater flexibility in targeting and firing arcs compared to fixed gun placements."
+ siege_artillery_desc: "Large-caliber artillery pieces designed for besieging fortifications, capable of firing heavy projectiles over long distances to breach walls and defenses."
+ spearhead_tactics_desc: "A military tactic that involves using a concentrated force to break through enemy lines, creating a gap for follow-up forces to exploit and encircle the enemy."
+ hand_grenades_desc: "Small explosive devices that can be thrown by hand, useful for clearing trenches and fortified positions."

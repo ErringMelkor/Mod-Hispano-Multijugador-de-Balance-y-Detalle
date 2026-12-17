@@ -1,0 +1,47 @@
+﻿l_english:
+
+#incluye lo siguiente: eventos y decisiones
+
+#china
+ je_imperial_examination_system: "Imperial Examination System"
+ je_imperial_examination_system_reason: "We must reform our education."
+
+#germany
+ je_german_unification_desc: "#g You will annex all south german minors"
+ je_north_german_minors_annexation: "#g You will annex all north german minors"
+ ruhr_boom_demografico: "Demographic Boom of the Ruhr Valley"
+ ruhr_boom.1.t: "Demographic Boom"
+ ruhr_boom.1.d: "The fruits of industrial expansion won't be in vain."
+ ruhr_boom.1.f: "The region of the Ruhr was an agrarion region until 1850. The never ending demand of coal should bring new workers into the region, making it one of the most industrialized regions of the world."
+ je_ruhr_boom_main: "Boom of the Ruhr Valley"
+ je_ruhr_boom_main_reason: "Expand the production of coal will ensure the creation of uncountable new jobs"
+ je_ruhr_boom_main_status: "The fast industrialization of the 19th century brings a larger demand of workforce"
+ 
+#great britain
+ je_irish_discrimination: "The Matter of Ireland"
+ je_irish_discrimination_reason: "Great Britain has long treated Ireland like a colonied to be exploited, and profited from it. With the advent of the Industrialization, this may come at a human cost that may only be resolved through reform."
+
+#Italy
+ je_lake_fucine_reason: "The draining will produce one of the most fertile lands in the Italic Peninsula."
+ lake_fucine.1.t: "Draining completed."
+ lake_fucine.1.d: "After four long years, the basin shall be home to the best crops in the Adriatic coast."
+ lake_fucine.1.f: "Lake Fucine was located inbetween the Sirente and Velino mountain chans on the northeast, the Salviano mons on the west, Vallelonga at the south and Giovenco Valley at the east."
+ lake_fucine.1.a: "A bountiful harvest awaits us."
+ drain_lake_fucine_decision: "Drain Lake Fucine"
+ drain_lake_fucine_decision_desc: "Draining the Lake Fucine will create a fertile land for us to cultivate."
+ je_lake_fucine: "Drain the Lake Fucine"
+ lake_fucine_draining_modifier: "Draining Lake Fucine"
+
+#southamerica
+ ##generic
+ fervor_nacional: "National Enthusiasm"
+ reconquista_andina: "Andine Reconquest"
+ federacion_de_hierro: "Iron Federation"
+ ##argentina
+ formation.69.t: "Río de la Plata Unification"
+ formation.69.d: "Through cannons or diplomacy, we achieve success."
+ formation.13.a: "Our future shines silver."
+ plt_explosion_demografica: "Rioplatense Demographic Boom"
+ ##brasil
+ brz_brasil_brasileiro1: "Brasil Brasileiro"
+ bra_explosion_demografica: "Brazilian Demographic Explosion"

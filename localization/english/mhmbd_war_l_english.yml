@@ -1,0 +1,42 @@
+﻿l_english:
+
+#incluye lo siguiente: ejercito, rasgos de comandante, condiciones de batalla, opciones de mobilizacion y acciones militares
+
+#unit types
+ basic_cavalry_commander: "Basic Cavalry Commander"
+ experienced_cavalry_commander: "Experienced Cavalry Commander"
+ expert_cavalry_commander: "Expert Cavalry Commander"
+
+ basic_infantry_commander: "Basic Infantry Commander"
+ experienced_infantry_commander: "Experienced Infantry Commander"
+ expert_infantry_commander: "Expert Infantry Commander"
+
+ combat_unit_type_revolver_cavalry: "Revolver Cavalry"
+ combat_unit_type_carabineer: "Carabineers"
+
+#batte conditions
+ battle_condition_death_ride: "Death Ride"
+ battle_condition_decisive_cavalry_charge: "Decisive Cavalry Charge"
+ battle_condition_cavalry_charge: "Cavalry Charge"
+
+#mobilization options
+ mobilization_option_handcranked_machinegun: "Handcranked Machinegun"
+ mobilization_option_helmets: "Helmets"
+ mobilization_option_light_machineguns: "Light Machinegun"
+ mobilization_option_heavy_machineguns: "Heavy Machinegun"
+ mobilization_option_modern_uniforms: "Modern Uniforms"
+ mobilization_option_hand_grenades: "Hand Grenades"
+ mobilization_option_ambulances: "Ambulances"
+
+ mobilization_option_handcranked_machinegun_desc: "A rather crude machinegun operated by a hand crank, it provides a significant boost to firepower."
+ mobilization_option_helmets_desc: "Because you'd rather deal with a concussion than a perforated skull."
+ mobilization_option_light_machineguns_desc: "An improvement over the handcranked machinegun, proving more reliable and easier to use."
+ mobilization_option_heavy_machineguns_desc: "A larger, more powerful machinegun that provides devastating firepower."
+ mobilization_option_modern_uniforms_desc: "Modern uniforms provide better protection and comfort for soldiers in the field."
+ mobilization_option_hand_grenades_desc: "Small explosive devices that can be thrown by hand, useful for clearing trenches and fortified positions."
+ mobilization_option_ambulances_desc: "Vehicles designed to transport wounded soldiers from the battlefield to medical facilities."
+ 
+ tactical_equipment: "Tactical Equipment"
+ mobilization_option_close_air_support_desc: "Close Air Support (CAS) aircraft provide direct aid to ground troops by attacking enemy positions and providing reconnaissance."
+ mobilization_option_field_works_desc: "Field fortifications provide defensive structures and obstacles to protect troops from enemy fire."
+ 

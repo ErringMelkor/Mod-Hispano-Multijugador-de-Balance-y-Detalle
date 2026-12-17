@@ -1,0 +1,97 @@
+﻿l_english:
+
+#localizaciones que han quedado sin uso (no hay un archivo en el mod que las utilice)
+
+#estados modificados
+ STATE_HAINAN: "Hainan"
+
+ STATE_GREATER_MARYLAND: "Greater Maryland"
+ STATE_NEW_ENGLAND: "New England"
+ STATE_GREATER_MASSACHUSETTS: "Greater Massachusetts"
+ 
+ HUB_NAME_STATE_GREATER_MARYLAND_city: "Washingtong"
+ HUB_NAME_STATE_GREATER_MARYLAND_port: "Prince Frederick"
+ HUB_NAME_STATE_GREATER_MARYLAND_farm: "Leonardtown"
+ HUB_NAME_STATE_NEW_ENGLAND_city: "Kingston"
+ HUB_NAME_STATE_NEW_ENGLAND_farm: "Salem"
+ HUB_NAME_STATE_NEW_ENGLAND_wood: "Lawrence"
+ HUB_NAME_STATE_NEW_ENGLAND_port: "Newburyport"
+ HUB_NAME_STATE_GREATER_MASSACHUSETTS_city: "Providence"
+ HUB_NAME_STATE_GREATER_MASSACHUSETTS_port: "Fall River"
+ HUB_NAME_STATE_GREATER_MASSACHUSETTS_farm: "Warwick"
+ HUB_NAME_STATE_GREATER_MASSACHUSETTS_wood: "Newport"
+
+#paises
+ YUA: "Great Yuan"
+ YUA_ADJ: "Yuan"
+ 
+#formaciones militares
+ Bordered_Golden_Banner: "Bordered Golden Banner Army" 
+ ImperialSongArmy: "Imperial Song Army"
+
+#rasgo de grupo de interes
+ ig_trait_secret_societies: "Secret Societies"
+
+#ideologias
+ ideology_individualist_mod: "Individualist"
+ ideology_individualist_mod_desc: "This group believes in societal rewards only for those that already have succeeded in life."
+ ideology_anti_clerical_mod: "Anti Clerical"
+
+#culturas
+ South_Slavic: "Jugoslav"
+ Native_Noramerican: "Native Noramerican"
+ West_Afro: "West African"
+ Center_Afro: "Center African"
+ East_Afro: "East African"
+ South_Afro: "South African"
+
+#condiciones de batalla
+ battle_condition_gas_attack: "Gas Attack"
+ battle_condition_gas_defense: "Gas Defense"
+
+#tropas
+ combat_unit_type_screw_frigate: "Screw Frigate"
+ combat_unit_type_screw_manowar: "Screw Manowar"
+
+#tratados
+ treaty_name_french_patwarahi_agreement: "Convention of Pondicherry"
+
+#modificadores
+ Swedish_efficiency: "Swedish Efficiency"
+ Swedish_efficiency_desc: "Standardized processes, precision engineering, and disciplined labor practices—Swedish industry sets the benchmark for output with minimal waste and maximum coordination."
+ 
+#eventos
+ je_military_balance_era3_reason: "We must balance our research."
+ je_military_balance_era3_2_reason: "We must balance our research."
+ je_military_balance_era3_5_reason: "We must balance our research."
+ je_military_balance_era3_5_2_reason: "We must balance our research."
+ je_military_balance_era4_reason: "We must balance our research."
+ je_military_balance_era4_2_reason: "We must balance our research."
+ je_military_balance_era4_5_reason: "We must balance our research."
+ je_military_balance_era4_5_2_reason: "We must balance our research."
+ je_military_balance_era5_reason: "We must balance our research."
+ je_military_balance_era5_2_reason: "We must balance our research."
+ je_military_balance_era5_5_reason: "We must balance our research."
+ je_military_balance_era5_5_2_reason: "We must balance our research."
+
+ je_eic_ideology: "Ideological Reform"
+ je_eic_ideology_reason: "The ideologies of the Company must go with the times."
+ je_eic_india: "Birth of Bharat"
+ je_eic_india_reason: "Long divided by princes and empires, the subcontinent now moves as one. The time has come to unite our people under a single banner — not as fragments of the past, but as a sovereign India reborn."
+ 
+ je_golden_crescent_reason: "We must develop our economy."
+
+ yellow_river_boom_demografico: "Five year plan accomplished!"
+ blue_river_boom_demografico: "Five year plan accomplished!"
+
+#ni idea de que se usaba
+ military_balance_1: "Military Balance Penalty 1"
+ military_balance_2: "Military Balance Penalty 2"
+ military_balance_3: "Military Balance Penalty 3"
+ military_balance_4: "Military Balance Penalty 4"
+ military_balance_5: "Military Balance Penalty 5"
+ military_balance_6: "Military Balance Penalty 6"
+
+ La_plata_agro_complex: "La Plata Agro Complex"
+
+ modifier_peruano: "Imperial Examination"

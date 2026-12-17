@@ -1,0 +1,55 @@
+﻿l_english:
+
+#mexico no lo tiene todo en ingles
+
+#incluye lo siguiente: acciones diplomaticas, bloque de poder y grandes unificaciones
+
+#diplomatics actions
+ ##send money interaction
+ send_money: "Send Money"
+ send_money_desc: "Transfers #g 100.000#!@money!"
+ send_money_big: "Send More Money"
+ send_money_big_desc: "Transfers #g 1.000.000#!@money!"
+
+ ##demografic boom
+ major_explosion_demografica: "Demographic Boom"
+
+#power blocs principes
+ principle_group_healthcare_focus: "Healthcare Focus Group"
+ principle_group_bureaucracy_focus: "Bureaucracy Focus Group"
+ principle_group_mining_focus: "Mining Focus Group"
+ principle_group_agricultural_focus: "Agricultural Focus Group"
+ principle_group_manufacturing_focus: "Manufacturing Focus Group"
+ principle_group_colonial_focus: "Colonial Focus Group"
+ principle_group_foreign_investment_focus: "Foreign Investment Focus Group"
+ principle_group_defensive_cooperation_focus: "Defensive Cooperation Focus Group"
+
+ principle_healthcare_focus_1_desc: "Aids in the development of healthcare infrastructure and services."
+ principle_bureaucracy_focus_1_desc: "Lessens bureaucratic inefficiencies and improves administrative functions."
+ principle_mining_focus_1_desc: "Increases mining output and efficiency."
+ principle_agricultural_focus_1_desc: "Boosts agricultural productivity and output."
+ principle_manufacturing_focus_1_desc: "Improves upon manufacturing processes and industrial might."
+ principle_colonial_focus_1_desc: "Eases the management and development of colonial territories."
+ principle_foreign_investment_focus_1_desc: "Encourages foreign investment and delegated economic growth."
+ principle_defensive_cooperation_focus_1_desc: "Enhances military cooperation and joint defense capabilities."
+
+ principle_healthcare_focus_2_desc: "Aids in the development of healthcare infrastructure and services."
+ principle_bureaucracy_focus_2_desc: "Lessens bureaucratic inefficiencies and improves administrative functions."
+ principle_mining_focus_2_desc: "Increases mining output and efficiency."
+ principle_agricultural_focus_2_desc: "Boosts agricultural productivity and output."
+ principle_manufacturing_focus_2_desc: "Improves upon manufacturing processes and industrial might."
+ principle_colonial_focus_2_desc: "Eases the management and development of colonial territories."
+ principle_foreign_investment_focus_2_desc: "Encourages foreign investment and delegated economic growth."
+ principle_defensive_cooperation_focus_2_desc: "Enhances military cooperation and joint defense capabilities."
+
+ principle_healthcare_focus_3_desc: "Aids in the development of healthcare infrastructure and services."
+ principle_bureaucracy_focus_3_desc: "Lessens bureaucratic inefficiencies and improves administrative functions."
+ principle_mining_focus_3_desc: "Increases mining output and efficiency."
+ principle_agricultural_focus_3_desc: "Boosts agricultural productivity and output."
+ principle_manufacturing_focus_3_desc: "Improves upon manufacturing processes and industrial might."
+ principle_colonial_focus_3_desc: "Eases the management and development of colonial territories."
+ principle_foreign_investment_focus_3_desc: "Encourages foreign investment and delegated economic growth."
+ principle_defensive_cooperation_focus_3_desc: "Enhances military cooperation and joint defense capabilities."
+
+#unification
+ unification_candidate: "Unification candidate"
