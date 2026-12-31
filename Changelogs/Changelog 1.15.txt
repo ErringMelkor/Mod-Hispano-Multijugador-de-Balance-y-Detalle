@@ -15,3 +15,15 @@ Japón:
 	Sistema Terakoya:
 		Bono a la Educación: 25% -> 27.5%
 		Bono a la Educación para Campesinos: 20% -> 22.5%
+
+### 29-11-26 - 2-11-26 ###
+
+Militar:
+	"Kill Rate": Ahora que paradox ha arreglado el modificador (gracias paradox) vamos a rebajarlo ligeramente en tecnologías y métodos para evitar una masacre total.
+	Armas Químicas:
+		Ataque: 8 -> 10
+		Kill Rate: 25% -> -15%. Vamos a invertir este modificador para asegurar que no sea del 100%. A cambio, obtiene más Ataque.
+
+Instituciones:
+	La Ley "Colonización Interna" otorga una reducción al coste de su institución: 0% -> 50%.
+	

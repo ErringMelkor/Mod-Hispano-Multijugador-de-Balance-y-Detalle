@@ -32,9 +32,10 @@
 			save_scope_as = tsar_scope
 		}
 		create_character = {
-			template = RUS_Pavel_Kiselyov
+			template = RUS_pavel_kiselyov_template
 			on_created = {
 				set_variable = kiselyov_var
+				set_as_interest_group_leader = yes
 			}
 		}
 		random_scope_character = {
@@ -50,7 +51,7 @@
 		default_option = yes
 		show_as_tooltip = {
 			create_character = {
-				template = RUS_Pavel_Kiselyov
+				template = RUS_pavel_kiselyov_template
 			}
 		}
 
@@ -60,7 +61,7 @@
 		name = age_of_nicholas_i.2.b
 		show_as_tooltip = {
 			create_character = {
-				template = RUS_Pavel_Kiselyov
+				template = RUS_pavel_kiselyov_template
 			}
 		}
 		scope:kiselyov_scope = {

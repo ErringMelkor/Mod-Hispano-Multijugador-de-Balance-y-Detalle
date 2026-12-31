@@ -87,7 +87,6 @@ needle_gun = {
 	category = military
 
 	modifier = {
-		unit_kill_rate_add = 0.05
 		unit_combat_unit_type_line_infantry_offense_add = 2
 	}
 	

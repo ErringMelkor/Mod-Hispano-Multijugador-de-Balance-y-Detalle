@@ -47,22 +47,18 @@ REPLACE_OR_CREATE:RUS_alexander_ii = { #Alexander II, son of Nicholas I
 	}
 }
 
-REPLACE_OR_CREATE:RUS_pavel_kiselyov = { # Count Pavel Kiselyov, gran reformador de la época de Nicolás I.
+REPLACE_OR_CREATE:RUS_pavel_kiselyov_template = { # Count Pavel Kiselyov, gran reformador de la época de Nicolás I.
 	first_name = Pavel
 	last_name = Kiselyov
-    #dna = dna_pavel_kiselyov # TODO
+    #dna = dna_pavel_kiselyov #TODO
 	historical = yes
 	birth_date = 1788.1.19
-	ig_leader = yes
 	culture=cu:russian
 	interest_group = ig_armed_forces
 	ideology = ideology_nicholean_reformer_leader
 	home_region = STATE_MOSCOW
 	
 	traits = {
-		meticulous
-		persistent
-		arrogant
 		experienced_political_operator
 	}
 }

@@ -222,6 +222,12 @@ REPLACE_OR_CREATE:law_colonial_resettlement = {
 	}
 }
 
+INJECT:law_internal_colonization = {
+	institution_modifier = {
+		country_institution_cost_institution_colonial_affairs_mult = -0.5
+	}
+}
+
 REPLACE_OR_CREATE:law_colonial_exploitation = {
 	group = lawgroup_colonization
 

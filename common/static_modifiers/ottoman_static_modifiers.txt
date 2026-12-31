@@ -31,7 +31,7 @@ REPLACE_OR_CREATE:sick_man_of_europe = {
 
 la_ultima_cruzada = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_positive.dds
-	unit_kill_rate_add = 0.25
+	unit_kill_rate_add = 0.15
 	building_training_rate_mult = 0.15
 }
 
