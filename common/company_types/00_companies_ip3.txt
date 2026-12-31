@@ -116,10 +116,12 @@ company_mate_gavrilovic = {
 		any_scope_state = {
 			state_region = s:STATE_CROATIA
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_food_industry
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_CROATIA
+			building = building_food_industry
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -339,6 +341,17 @@ company_jakub_klein = {
 		building_chemical_plant
 	}
 
+	possible_prestige_goods = {
+		prestige_good_generic_paper
+	}
+
+	prestige_goods_trigger = {
+		custom_tooltip = {
+			text = je_prestige_goods_paper_complete_tt
+			has_variable = prestige_good_generic_paper_var
+		}
+	}
+
 	potential = {
 		has_interest_marker_in_region = sr:region_balkans
 	}
@@ -421,7 +434,7 @@ company_elso_budapesti_gozmalom = {
 	}
 
 	potential = {
-		has_interest_marker_in_region = region_balkans
+		has_interest_marker_in_region = sr:region_balkans
 		has_dlc_feature = ip3_content
 	}
 
@@ -438,12 +451,14 @@ company_elso_budapesti_gozmalom = {
 	possible = {
 		any_scope_state = {
 			state_region = s:STATE_CENTRAL_HUNGARY
+			is_incorporated = yes
 			any_scope_building = {
 				is_building_type = building_food_industry
 			}
 		}
 		any_scope_state = {
 			has_state_trait = state_trait_pannonian_plain
+			is_incorporated = yes
 			any_scope_building = {
 				is_building_type = building_wheat_farm
 				level >= 5
@@ -577,6 +592,17 @@ company_oesterreichisch_alpine_montangesellschaft = {
 
 	extension_building_types = {
 		building_railway
+	}
+
+	possible_prestige_goods = {
+		prestige_good_generic_steel
+	}
+
+	prestige_goods_trigger = {
+		custom_tooltip = {
+			text = je_prestige_goods_steel_complete_tt
+			has_variable = prestige_good_generic_steel_var
+		}
 	}
 
 	potential = {

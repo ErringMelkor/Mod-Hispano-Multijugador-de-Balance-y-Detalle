@@ -151,6 +151,9 @@
   unit_combat_unit_type_carabineer_defense_add: "Carabinero $unit_defense_add$"
   unit_combat_unit_type_carabineer_defense_add_desc: "Incremento plano a la $unit_defense_add$."
 
+  building_group_bg_extraction_unincorporated_throughput_add: "$concept_throughput$ de $bg_extraction$ en $concept_unincorporated_states$"
+  building_group_bg_extraction_unincorporated_throughput_add_desc: "Una bonificación o penalización al [concept_throughput|l] de la $bg_extraction$ de [Concept('concept_unincorporated_state', 'estados no incorporados')]"
+ 
   #Tecnologías
   brass_cars: "Aleaciones de Latón"
   brass_cars_desc: "Experimentos con distintas combinaciones de materiales para aligerar el peso del automóbil y facilitar la cadena de producción."

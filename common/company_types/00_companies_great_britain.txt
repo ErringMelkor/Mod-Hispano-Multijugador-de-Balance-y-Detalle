@@ -43,10 +43,12 @@ company_j_p_coats = {
 		any_scope_state = {
 			state_region = s:STATE_LOWLANDS
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_textile_mill
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_LOWLANDS
+			building = building_textile_mill
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -116,10 +118,12 @@ company_armstrong_whitworth = {
 		any_scope_state = {
 			state_region = s:STATE_YORKSHIRE
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_shipyard
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_YORKSHIRE
+			building = building_shipyard
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -191,10 +195,12 @@ company_john_brown = {
 		any_scope_state = {
 			state_region = s:STATE_LOWLANDS
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_shipyard
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_LOWLANDS
+			building = building_shipyard
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 

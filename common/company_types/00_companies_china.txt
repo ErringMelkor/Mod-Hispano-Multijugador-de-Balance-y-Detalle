@@ -2,7 +2,8 @@
 company_kaiping_mining = {
 	icon = "gfx/interface/icons/company_icons/historical_company_icons/chinese_kaiping_mining_company.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_mining.dds"
-
+	category = bureaucrat_owned
+	
 	flavored_company = yes
 
 	preferred_headquarters = { STATE_BEIJING STATE_ZHILI }
@@ -132,10 +133,12 @@ company_hanyang_arsenal = {
 		any_scope_state = {
 			state_region = s:STATE_EASTERN_HUBEI
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_arms_industry
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_EASTERN_HUBEI
+			building = building_arms_industry
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -205,10 +208,12 @@ company_foochow_arsenal = {
 		any_scope_state = {
 			state_region = s:STATE_FUJIAN
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_shipyard
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_FUJIAN
+			building = building_shipyard
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -278,10 +283,12 @@ company_jingdezhen = {
 		any_scope_state = {
 			state_region = s:STATE_JIANGXI
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_glassworks
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_JIANGXI
+			building = building_glassworks
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 

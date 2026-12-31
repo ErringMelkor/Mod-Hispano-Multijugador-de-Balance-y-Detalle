@@ -44,10 +44,12 @@ company_ilva = {
 		any_scope_state = {
 			state_region = s:STATE_PIEDMONT
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_steel_mill
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_PIEDMONT
+			building = building_steel_mill
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -209,10 +211,12 @@ company_ricordi = {
 		any_scope_state = {
 			state_region = s:STATE_LOMBARDY
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_art_academy
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_LOMBARDY
+			building = building_art_academy
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -363,10 +367,12 @@ company_stt = {
 		any_scope_state = {
 			state_region = s:STATE_ISTRIA
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_shipyard
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_ISTRIA
+			building = building_shipyard
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 

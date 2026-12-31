@@ -32,10 +32,12 @@ company_bengal_coal_company = {
 		any_scope_state = {
 			state_region = s:STATE_WEST_BENGAL
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_coal_mine
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_WEST_BENGAL
+			building = building_coal_mine
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -111,10 +113,12 @@ company_bombay_dyeing_company = {
 		any_scope_state = {
 			state_region = s:STATE_BOMBAY
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_textile_mill
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_BOMBAY
+			building = building_textile_mill
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -257,8 +261,10 @@ company_bombay_burmah_trading_corporation = {
 	}
 
 	attainable = {
-		any_scope_state = {
-			has_state_trait = state_trait_burmese_teak
+		hidden_trigger = { # Hide attainable if it's always fulfilled by possible
+			any_scope_state = {
+				has_state_trait = state_trait_burmese_teak
+			}
 		}
 	}
 
@@ -266,6 +272,7 @@ company_bombay_burmah_trading_corporation = {
 		OR = {
 			any_scope_state = {
 				has_state_trait = state_trait_burmese_teak
+				is_incorporated = yes
 				any_scope_building = {
 					is_building_type = building_logging_camp
 					level >= 5
@@ -273,6 +280,7 @@ company_bombay_burmah_trading_corporation = {
 			}
 			any_scope_state = {
 				has_state_trait = state_trait_burmese_teak
+				is_incorporated = yes
 				any_scope_building = {
 					is_building_type = building_hardwood_logging
 					level >= 2
@@ -360,10 +368,12 @@ company_madura_mills = {
 		any_scope_state = {
 			state_region = s:STATE_MADRAS
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_textile_mill
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_MADRAS
+			building = building_textile_mill
+			levels >= 5
+			is_incorporated = yes
 		}
 		has_technology_researched = cotton_gin
 	}
@@ -432,10 +442,12 @@ company_assam_company = {
 		any_scope_state = {
 			state_region = s:STATE_ASSAM
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_tea_plantation
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_ASSAM
+			building = building_tea_plantation
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -501,10 +513,12 @@ company_wadia_shipbuilders = {
 		any_scope_state = {
 			state_region = s:STATE_BOMBAY
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_shipyard
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_BOMBAY
+			building = building_shipyard
+			levels >= 5
+			is_incorporated = yes
 		}
 		has_technology_researched = gantry_cranes
 	}
@@ -782,10 +796,12 @@ company_calcutta_electric = {
 		any_scope_state = {
 			state_region = s:STATE_WEST_BENGAL
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_power_plant
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_WEST_BENGAL
+			building = building_power_plant
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 

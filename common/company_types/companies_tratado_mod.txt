@@ -2,6 +2,8 @@ company_east_indies_trading_company = {
 	icon = "gfx/interface/icons/company_icons/basic_shipyards.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_harbor_shipbuilding.dds"
 	
+	flavored_company = yes
+
 	building_types = {
 		building_trade_center
 		building_port
@@ -23,10 +25,14 @@ company_east_indies_trading_company = {
 	}
 	
 	potential = {
-		is_in_geographic_region = geographic_region_han_homelands
 	}
 
-    attainable = {
+	attainable = {
+		hidden_trigger = { # Hide attainable if it's always fulfilled by possible
+			any_scope_state = {
+            	is_in_geographic_region = geographic_region_han_homelands
+			}
+		}
 	}
 
 	possible = {
@@ -64,6 +70,8 @@ company_augustine_heard = {
 	icon = "gfx/interface/icons/company_icons/basic_shipyards.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_harbor_shipbuilding.dds"
 	
+	flavored_company = yes
+
 	building_types = {
 		building_trade_center
 		building_port
@@ -80,11 +88,15 @@ company_augustine_heard = {
 	}
 
 	potential = {
-		is_in_geographic_region = geographic_region_han_homelands
 		c:USA ?= this
 	}
 
-    attainable = {
+	attainable = {
+		hidden_trigger = { # Hide attainable if it's always fulfilled by possible
+			any_scope_state = {
+            	is_in_geographic_region = geographic_region_han_homelands
+			}
+		}
 	}
 
 	possible = {
@@ -116,6 +128,8 @@ company_remi_schmidt = {
 	icon = "gfx/interface/icons/company_icons/basic_shipyards.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_harbor_shipbuilding.dds"
 	
+	flavored_company = yes
+
 	building_types = {
 		building_trade_center
 		building_port
@@ -132,11 +146,15 @@ company_remi_schmidt = {
 	}
 
 	potential = {
-		is_in_geographic_region = geographic_region_han_homelands
 		c:FRA ?= this
 	}
 
-    attainable = {
+	attainable = {
+		hidden_trigger = { # Hide attainable if it's always fulfilled by possible
+			any_scope_state = {
+            	is_in_geographic_region = geographic_region_han_homelands
+			}
+		}
 	}
 
 	possible = {
@@ -168,6 +186,8 @@ company_gibb_livingston = {
 	icon = "gfx/interface/icons/company_icons/basic_shipyards.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_harbor_shipbuilding.dds"
 	
+	flavored_company = yes
+
 	building_types = {
 		building_trade_center
 		building_port
@@ -184,11 +204,15 @@ company_gibb_livingston = {
 	}
 
 	potential = {
-		is_in_geographic_region = geographic_region_han_homelands
 		c:GBR ?= this
 	}
 
-    attainable = {
+	attainable = {
+		hidden_trigger = { # Hide attainable if it's always fulfilled by possible
+			any_scope_state = {
+            	is_in_geographic_region = geographic_region_han_homelands
+			}
+		}
 	}
 
 	possible = {

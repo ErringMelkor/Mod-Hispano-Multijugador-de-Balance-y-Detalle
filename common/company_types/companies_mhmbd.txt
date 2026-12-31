@@ -86,10 +86,7 @@ company_Alpargatas = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 	
 	flavored_company = yes
-	preferred_headquarters = { STATE_SAO_PAULO }
-	
 
-	
 	building_types = {  #26
         building_cotton_plantation
 		building_logging_camp
@@ -1233,6 +1230,8 @@ company_mondragon = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 	
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_MEXICO }
 	
 	building_types = {  
 		building_arms_industry
@@ -1297,6 +1296,8 @@ company_la_cruz_azul = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_heavy.dds"
 	
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_MEXICO }
 	
 	building_types = {  
 		building_tooling_workshop
@@ -1675,6 +1676,8 @@ company_donald_mckey = {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_MASSACHUSETTS }
+
 	building_types = {
 		building_shipyard
 	}
@@ -1741,6 +1744,8 @@ company_levi = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_CALIFORNIA }
 
 	building_types = {
 		building_textile_mill
@@ -3066,6 +3071,8 @@ company_aramco= {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_NEJD }
+
 	building_types = {
 		building_oil_rig
 		building_power_plant
@@ -3140,6 +3147,8 @@ company_ansteel= {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_heavy.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_SHENGJING }
 
 	building_types = {
 		building_steel_mill
@@ -3219,6 +3228,8 @@ company_bmmi= {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_ABU_DHABI }
+
 	building_types = {
 		building_trade_center
 	}
@@ -3285,6 +3296,8 @@ company_nakajima= {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_heavy.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_KANTO }
 
 	building_types = {
 		building_automotive_industry
@@ -3436,6 +3449,8 @@ company_indochina_yunnan_railway= {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_TONKIN }
+
 	building_types = {
 		building_railway
 	}
@@ -3516,6 +3531,8 @@ company_itc_limited= {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_BOMBAY }
+
 	building_types = {
 		building_tobacco_plantation
 		building_paper_mill
@@ -3594,6 +3611,8 @@ company_tuason_sampedro= {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_LUZON }
+
 	building_types = {
 		building_logging_camp
 		building_hardwood_logging
@@ -3662,6 +3681,8 @@ company_yuhan= {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_SEOUL }
+
 	building_types = {
 		building_food_industry
 	}
@@ -3727,6 +3748,8 @@ company_lanificio_paoletti = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_VENETIA }
 
 	building_types = {
 		building_textile_mill
@@ -3924,6 +3947,8 @@ company_bosendorfer = {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_AUSTRIA }
+
 	building_types = {
 		building_art_academy
 	}
@@ -3992,6 +4017,8 @@ company_brocard = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_INGRIA }
 
 	building_types = {
 		building_synthetics_plant
@@ -4076,6 +4103,8 @@ company_burberry = {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_HOME_COUNTIES }
+
 	building_types = {
 		building_textile_mill
 	}
@@ -4142,6 +4171,8 @@ company_callipo = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_harbor_shipbuilding.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_CALABRIA }
 
 	building_types = {
 		building_fishing_wharf
@@ -4213,6 +4244,8 @@ company_cassina = {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_LOMBARDY }
+
 	building_types = {
 		building_furniture_manufactory
 	}
@@ -4282,6 +4315,8 @@ company_colonial_shipping = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_harbor_shipbuilding.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_ESTREMADURA }
 
 	building_types = {
 		building_shipyard
@@ -4359,6 +4394,8 @@ company_electric_lighting_company = {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_ILE_DE_FRANCE }
+
 	building_types = {
 		building_electrics_industry
 		building_power_plant
@@ -4433,6 +4470,8 @@ company_damen_schelde = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_harbor_shipbuilding.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_HOLLAND }
 
 	building_types = {
 		building_shipyard
@@ -4511,6 +4550,8 @@ company_kharkov_locomotive = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_heavy.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_KHARKOV }
 
 	building_types = {
 		building_motor_industry
@@ -4631,8 +4672,15 @@ company_giesche = {
 
 	possible = {
 		any_scope_state = {
-			state_region = {
-				is_homeland = cu:polish
+			OR = {
+				state_region = s:STATE_EAST_PRUSSIA 
+				state_region = s:STATE_WEST_PRUSSIA
+				state_region = s:STATE_POSEN
+				state_region = s:STATE_GREATER_POLAND
+				state_region = s:STATE_LESSER_POLAND
+				state_region = s:STATE_MAZOVIA
+				state_region = s:STATE_WEST_GALICIA
+				state_region = s:STATE_EAST_GALICIA
 			}
 			is_incorporated = yes
 			any_scope_building = {
@@ -4693,6 +4741,8 @@ company_gjkrol = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_plantation.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_FRIESLAND }
 
 	building_types = {
 		building_chemical_plant
@@ -4770,6 +4820,8 @@ company_hirtemberg = {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_AUSTRIA }
+
 	building_types = {
 		building_munition_plant
 	}
@@ -4838,6 +4890,8 @@ company_holmegaard = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_ZEALAND }
 
 	building_types = {
 		building_glassworks
@@ -4914,6 +4968,8 @@ company_lindt_sprungli = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_EAST_SWITZERLAND }
 
 	building_types = {
 		building_food_industry
@@ -5002,6 +5058,8 @@ company_mauser = {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_BADEN }
+
 	building_types = {
 		building_munition_plant
 		building_arms_industry
@@ -5071,6 +5129,8 @@ company_modo = {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_NORRLAND }
+
 	building_types = {
 		building_logging_camp
 		building_hardwood_logging
@@ -5137,6 +5197,8 @@ company_nitroglycerinab = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_mining.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_SVEALAND }
 
 	building_types = {
 		building_explosives_factory
@@ -5208,6 +5270,8 @@ company_montenegro_post = {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_MONTENEGRO }
+
 	building_types = {
 		building_paper_mill
 	}
@@ -5227,7 +5291,6 @@ company_montenegro_post = {
 			has_variable = prestige_good_generic_paper_var
 		}
 	}
-
 
 	potential = {
 		has_interest_marker_in_region = sr:region_balkans
@@ -5285,6 +5348,8 @@ company_papeleras = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_VALENCIA }
 
 	building_types = {
 		building_paper_mill
@@ -5362,6 +5427,8 @@ company_peiraiki_patraiki = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_PELOPONNESE }
 
 	building_types = {
 		building_textile_mill
@@ -5513,6 +5580,8 @@ company_stahwille = {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_WESTPHALIA }
+
 	building_types = {
 		building_tooling_workshop
 		building_iron_mine
@@ -5580,6 +5649,8 @@ company_stella_artois = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_light.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_FLANDERS }
 
 	building_types = {
 		building_food_industry
@@ -5656,6 +5727,8 @@ company_union_de_explosivos = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_mining.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_NEW_CASTILE }
 
 	building_types = {
 		building_explosives_factory
@@ -5737,6 +5810,8 @@ company_vickers = {
 
 	flavored_company = yes
 
+	preferred_headquarters = { STATE_HOME_COUNTIES }
+
 	building_types = {
 		building_automotive_industry
 		building_arms_industry
@@ -5808,6 +5883,8 @@ company_whittall = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_plantation.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_EASTERN_THRACE }
 
 	building_types = {
 		building_opium_plantation
@@ -5885,6 +5962,8 @@ company_zeytinburnu_demir_fabrikasi = {
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_heavy.dds"
 
 	flavored_company = yes
+
+	preferred_headquarters = { STATE_EASTERN_THRACE }
 
 	building_types = {
 		building_iron_mine
