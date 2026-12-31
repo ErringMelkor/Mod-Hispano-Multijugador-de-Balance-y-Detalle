@@ -1170,7 +1170,6 @@ principle_exploit_members_3 = {
 	leader_modifier = {
 		# Modifiers from previous level(s)		
 		country_authority_mult = 0.3
-		state_construction_mult = 0.05
 		# Increase leader influence
 		country_influence_mult = 0.3
 	}

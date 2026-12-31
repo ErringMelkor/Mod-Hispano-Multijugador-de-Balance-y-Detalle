@@ -26,4 +26,14 @@ Militar:
 
 Instituciones:
 	La Ley "Colonización Interna" otorga una reducción al coste de su institución: 0% -> 50%.
-	
+
+Economía:
+	Tradicionalismo: Revertido a su valor vanilla el penalizador a las reinversiones de los aristócratas: -25% -> -50%
+		El objetivo es retrasar el escalado económico del trío de Rusia, India y China.
+
+Principios:
+	Enfoque Burocrático:
+		Autoridad por Edificio de Burocracia: 0.3 -> 0.2
+		Capacidad Fiscal: 6.5 -> 5
+	Explotación de Súbditos:
+		Eficiencia a la construcción: 5% -> 0%
