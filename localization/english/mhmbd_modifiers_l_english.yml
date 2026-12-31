@@ -19,4 +19,7 @@
  sca_explosion_demografica: "Demographic Boom of Scandinavia"
 
  unt_explosion_demografica: "Dutch Demographic Boom"
+
+ building_group_bg_extraction_unincorporated_throughput_add: "$bg_extraction$ $concept_throughput$ in $concept_unincorporated_states$"
+ building_group_bg_extraction_unincorporated_throughput_add_desc: "A bonus or penalty to the [concept_throughput] of $bg_extraction$ in [Concept('concept_unincorporated_state', '$concept_unincorporated_states|q$')]"
  

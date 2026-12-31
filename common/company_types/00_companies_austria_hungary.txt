@@ -144,10 +144,12 @@ company_mav = {
 		any_scope_state = {
 			state_region = s:STATE_CENTRAL_HUNGARY
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_motor_industry
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_CENTRAL_HUNGARY
+			building = building_motor_industry
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -224,10 +226,12 @@ company_manfred_weiss = {
 		any_scope_state = {
 			state_region = s:STATE_CENTRAL_HUNGARY
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_steel_mill
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_CENTRAL_HUNGARY
+			building = building_steel_mill
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -392,10 +396,12 @@ company_oevg = {
 		any_scope_state = {
 			state_region = s:STATE_AUSTRIA
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_arms_industry
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_AUSTRIA
+			building = building_arms_industry
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 

@@ -44,10 +44,12 @@ company_fundidora_monterrey = {
 		any_scope_state = {
 			state_region = s:STATE_RIO_GRANDE
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_steel_mill
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_RIO_GRANDE
+			building = building_steel_mill
+			levels >= 5
+			is_incorporated = yes
 		}
 		has_technology_researched = bessemer_process
 	}
@@ -186,10 +188,12 @@ company_csfa = {
 		any_scope_state = {
 			state_region = s:STATE_ANTOFAGASTA
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_sulfur_mine
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_ANTOFAGASTA
+			building = building_sulfur_mine
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -397,6 +401,7 @@ company_bunge_born = {
 company_la_rosada = {
 	icon = "gfx/interface/icons/company_icons/historical_company_icons/paraguay_la_rosada.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_heavy.dds"
+	category = bureaucrat_owned
 
 	flavored_company = yes
 
@@ -441,10 +446,12 @@ company_la_rosada = {
 		any_scope_state = {
 			state_region = s:STATE_BAJO_PARAGUAY
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_arms_industry
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_BAJO_PARAGUAY
+			building = building_arms_industry
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -479,6 +486,7 @@ company_la_rosada = {
 company_famae = {
 	icon = "gfx/interface/icons/company_icons/historical_company_icons/chile_fabrica_de_armas_de_la_nacion.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_heavy.dds"
+	category = bureaucrat_owned
 
 	flavored_company = yes
 
@@ -523,10 +531,12 @@ company_famae = {
 		any_scope_state = {
 			state_region = s:STATE_SANTIAGO
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_arms_industry
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_SANTIAGO
+			building = building_arms_industry
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -589,12 +599,10 @@ company_peruvian_amazon = {
 
 	possible = {
 		has_technology_researched = rubber_mastication
-		any_scope_state = {
-			state_region = s:STATE_PASTAZA
-			any_scope_building = {
-				is_building_type = building_rubber_plantation
-				level >= 5
-			}
+		has_building_levels_in_state_region = {
+			region = STATE_PASTAZA
+			building = building_rubber_plantation
+			levels >= 5
 		}
 	}
 
@@ -748,10 +756,12 @@ company_hbc = {
 		any_scope_state = {
 			state_region = s:STATE_MANITOBA
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_food_industry
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_MANITOBA
+			building = building_food_industry
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 

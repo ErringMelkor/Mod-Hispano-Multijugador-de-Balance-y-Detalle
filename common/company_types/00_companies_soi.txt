@@ -43,10 +43,12 @@ company_da_afghan_nassaji_sherkat = {
 		any_scope_state = {
 			state_region = s:STATE_BALKH
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_textile_mill
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_BALKH
+			building = building_textile_mill
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -273,10 +275,12 @@ company_west_ural_petroleum = {
 		any_scope_state = {
 			state_region = s:STATE_URALSK
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_oil_rig
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_URALSK
+			building = building_oil_rig
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -342,10 +346,12 @@ company_sherkat_shemali = {
 		any_scope_state = {
 			state_region = s:STATE_BALKH
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_cotton_plantation
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_BALKH
+			building = building_cotton_plantation
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -502,10 +508,12 @@ company_sherkate_eslamiya = {
 		any_scope_state = {
 			state_region = s:STATE_ISFAHAN
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_textile_mill
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_ISFAHAN
+			building = building_textile_mill
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -553,7 +561,7 @@ company_nicolas_portalis = {
 
 	potential = {
 		has_dlc_feature = ep1_content
-		has_interest_marker_in_region = sr:region_arabia
+		has_interest_marker_in_region = sr:region_near_east
 	}
 
 	attainable = {
@@ -568,10 +576,12 @@ company_nicolas_portalis = {
 		any_scope_state = {
 			state_region = s:STATE_LEBANON
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_silk_plantation
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_LEBANON
+			building = building_silk_plantation
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -640,10 +650,12 @@ company_hanseong_jeongi_hoesa = {
 		any_scope_state = {
 			state_region = s:STATE_SEOUL
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_power_plant
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_SEOUL
+			building = building_power_plant
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -710,10 +722,12 @@ company_kirgizian_mining_company= {
 		any_scope_state = {
 			state_region = s:STATE_SEMIRECHE
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_coal_mine
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_SEMIRECHE
+			building = building_coal_mine
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -944,7 +958,7 @@ company_moscow_irrigation_company = {
 
 	potential = {
 		has_dlc_feature = ep1_content
-		has_interest_marker_in_region = sr:region_greater_persia
+		has_interest_marker_in_region = sr:region_central_asia
 	}
 
 	attainable = {
@@ -980,10 +994,12 @@ company_moscow_irrigation_company = {
 		any_scope_state = {
 			state_region = s:STATE_FERGANA
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_cotton_plantation
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_FERGANA
+			building = building_cotton_plantation
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -1069,10 +1085,12 @@ company_guinness = {
 		any_scope_state = {
 			state_region = s:STATE_LEINSTER
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_food_industry
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_LEINSTER
+			building = building_food_industry
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -1248,7 +1266,7 @@ company_turkish_petroleum = {
 	}
 
 	potential = {
-		has_interest_marker_in_region = sr:region_arabia
+		has_interest_marker_in_region = sr:region_near_east
 	}
 
 	attainable = {
@@ -1366,10 +1384,12 @@ company_anglo_persian_oil = {
 		any_scope_state = {
 			state_region = s:STATE_KHUZESTAN
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_oil_rig
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_KHUZESTAN
+			building = building_oil_rig
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
@@ -1443,10 +1463,13 @@ company_national_iranian_oil = {
 
 	possible = {
 		has_technology_researched = pumpjacks
-		NOR = {
-			country_has_primary_culture = cu:british
-			any_scope_ally = {
+		custom_tooltip = {
+			text = company_national_iranian_oil_british_tt
+			NOR = {
 				country_has_primary_culture = cu:british
+				any_scope_ally = {
+					country_has_primary_culture = cu:british
+				}
 			}
 		}
 		custom_tooltip = {
@@ -1458,10 +1481,12 @@ company_national_iranian_oil = {
 		any_scope_state = {
 			state_region = s:STATE_KHUZESTAN
 			is_incorporated = yes
-			any_scope_building = {
-				is_building_type = building_oil_rig
-				level >= 5
-			}
+		}
+		has_building_levels_in_state_region = {
+			region = STATE_KHUZESTAN
+			building = building_oil_rig
+			levels >= 5
+			is_incorporated = yes
 		}
 	}
 
