@@ -1578,6 +1578,13 @@
 				state_region = s:STATE_ROSTOV
 				count = 1
 			}
+		}
+
+		create_military_formation = {
+			type = army
+			hq_region = sr:region_greater_persia
+			supply_hub = s:STATE_GREATER_CAUCASUS
+			name = Otdelniy_Kavkazskiy_Korpus
 
 			combat_unit = { # Tenginsk and Navaginsk Infantry, Kabarda and Kura Jägers
 				type = unit_type:combat_unit_type_line_infantry
@@ -1631,7 +1638,8 @@
 
 		create_military_formation = {
 			type = army
-			hq_region = sr:region_russia
+			hq_region = sr:region_eastern_europe
+			supply_hub = s:STATE_BREST
 			name = 2y_Pekhotniy_Korpus
 
 			combat_unit = { # Belozersk, Vologda Infantry
@@ -1727,6 +1735,7 @@
 		create_military_formation = {
 			type = army
 			hq_region = sr:region_eastern_europe
+			supply_hub = s:STATE_BREST
 			name = 3y_Pekhotniy_Korpus
 
 			combat_unit = { # Field Marshal the Duke of Wellington’s and Mogilev Infantry, Vitebsk and Polotsk Jägers
@@ -1911,6 +1920,7 @@
 		create_military_formation = {
 			type = army
 			hq_region = sr:region_eastern_europe
+			supply_hub = s:STATE_CHERSON
 			name = 5y_Pekhotniy_Korpus
 
 			combat_unit = { # Brest and Bialystok Infantry
@@ -1940,20 +1950,20 @@
 			combat_unit = { # Podolia and Zhitomir Jägers
 				type = unit_type:combat_unit_type_line_infantry
 				state_region = s:STATE_KIEV
-				count = 2
+				count = 4
 			}
 
-			combat_unit = { # Modlin and Praga Infantry
-				type = unit_type:combat_unit_type_line_infantry
-				state_region = s:STATE_MAZOVIA
-				count = 2
-			}
+		#	combat_unit = { # Modlin and Praga Infantry # TODO PRCAL-44877
+		#		type = unit_type:combat_unit_type_line_infantry
+		#		state_region = s:STATE_MAZOVIA
+		#		count = 2
+		#	}
 
-			combat_unit = { # Lublin and Zamosc Jägers
-				type = unit_type:combat_unit_type_line_infantry
-				state_region = s:STATE_LESSER_POLAND
-				count = 2
-			}
+		#	combat_unit = { # Lublin and Zamosc Jägers # TODO PRCAL-44877
+		#		type = unit_type:combat_unit_type_line_infantry
+		#		state_region = s:STATE_LESSER_POLAND
+		#		count = 2
+		#	}
 
 			# 5th Light Cavalry Division
 			combat_unit = { # Akhtyrka and Aleksandriya Hussar Regiments
@@ -2000,18 +2010,19 @@
 		create_military_formation = {
 			type = army
 			hq_region = sr:region_russia
+			supply_hub = s:STATE_NOVGOROD
 			name = Otdelniy_Grenaderskiy_Korpus
 
-			combat_unit = { # The Crown Prince of Prussia’s and Graf Arakcheev’s Grenadiers
-				type = unit_type:combat_unit_type_line_infantry
-				state_region = s:STATE_GREATER_POLAND
-				count = 2
-			}
+		#	combat_unit = { # The Crown Prince of Prussia’s and Graf Arakcheev’s Grenadiers # TODO PRCAL-44877
+		#		type = unit_type:combat_unit_type_line_infantry
+		#		state_region = s:STATE_GREATER_POLAND
+		#		count = 2
+		#	}
 
 			combat_unit = { # Samogitia Grenadiers and Field Marshal Prince Barclay de Tolly’s Carabiniers
 				type = unit_type:combat_unit_type_line_infantry
 				state_region = s:STATE_LITHUANIA
-				count = 2
+				count = 4
 			}
 
 			combat_unit = { # Kiev and His Royal Highness Prince Eugene of Württemberg’s Grenadiers
@@ -2158,6 +2169,11 @@
 				count = 22
 			}
 			save_scope_as = rus_baltic_fleet
+
+			ship = {
+				type = ship_type:ship_type_early_troop_ship
+				count = 10
+			}
 		}
 
 		create_character = {
@@ -2191,6 +2207,11 @@
 				count = 11
 			}
 			save_scope_as = rus_black_sea_fleet
+
+			ship = {
+				type = ship_type:ship_type_early_troop_ship
+				count = 5
+			}
 		}
 
 		create_character = {
@@ -2833,6 +2854,11 @@
 				type = ship_type:ship_type_frigate
 				count = 5
 			}
+
+			ship = {
+				type = ship_type:ship_type_early_troop_ship
+				count = 3
+			}
 		}
 	}
 
@@ -2926,6 +2952,11 @@
 				type = ship_type:ship_type_frigate
 				state_region = s:STATE_JUTLAND
 				count = 2
+			}
+
+			ship = {
+				type = ship_type:ship_type_early_troop_ship
+				count = 3
 			}
 		}
 	}
@@ -3290,6 +3321,11 @@
 				state_region = s:STATE_APULIA
 				count = 1
 			}
+
+			ship = {
+				type = ship_type:ship_type_early_troop_ship
+				count = 3
+			}
 		}
 	}
 
@@ -3623,6 +3659,11 @@
 				type = ship_type:ship_type_frigate
 				count = 18
 			}
+
+			ship = {
+				type = ship_type:ship_type_early_troop_ship
+				count = 9
+			}
 		}
 	}
 
@@ -3784,6 +3825,11 @@
 			ship = {
 				type = ship_type:ship_type_frigate
 				count = 4
+			}
+
+			ship = {
+				type = ship_type:ship_type_early_troop_ship
+				count = 3
 			}
 		}
 	}
@@ -3975,6 +4021,11 @@
 
 			ship = {
 				type = ship_type:ship_type_frigate
+				count = 3
+			}
+
+			ship = {
+				type = ship_type:ship_type_early_troop_ship
 				count = 3
 			}
 		}
